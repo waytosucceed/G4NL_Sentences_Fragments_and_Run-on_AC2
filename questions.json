@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "“Tom likes to play soccer. He also enjoys basketball.” is ______.",
+    "options": ["A run-on", "A fragment", "Two complete sentences"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Two sentences joined with no punctuation make a ______.",
+    "options": ["Run-on", "Fragment", "Complete sentence"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "“While the cat was sleeping.” is an example of a ______.",
+    "options": ["Run-on", "Fragment", "Complete sentence"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Run-on sentences can be fixed by adding a ______ or a conjunction.",
+    "options": ["Verb", "Full stop (.)", "Subject"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "A fragment is missing either a subject or a ______.",
+    "options": ["Verb", "Comma", "Capital letter"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which one is a complete sentence?",
+    "options": ["Running through the park.", "The dog barked loudly.", "Because it was raining."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which one is a fragment?",
+    "options": ["The bird sang in the tree.", "Singing in the tree.", "The bird flew away."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Which one is a run-on sentence?",
+    "options": ["The dog barked, and the cat ran away.", "The dog barked the cat ran away.", "The cat ran away."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Which one is a complete sentence?",
+    "options": ["The children built a sandcastle.", "Because they were at the beach.", "Building with buckets and shovels."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Which one is a fragment?",
+    "options": ["The rain fell heavily.", "We stayed indoors.", "Because it was raining."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which one is a complete sentence?",
+    "options": ["After the game ended.", "The players celebrated their victory.", "Running to the locker room."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which one is a fragment?",
+    "options": ["The boy kicked the ball.", "The ball rolled into the street.", "After the boy kicked the ball."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Which one is a run-on sentence?",
+    "options": ["The children went outside they played football.", "The children went outside, and they played football.", "They played football."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which one is a fragment?",
+    "options": ["The cake smelled delicious.", "Smelled delicious.", "She baked the cake."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Which one is a complete sentence?",
+    "options": ["The cat slept on the sofa.", "Sleeping on the sofa.", "While the cat was sleeping."],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q16",
+    "question": "A complete sentence must have both a subject and a verb.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q17",
+    "question": "A fragment expresses a complete thought.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q18",
+    "question": "“Because it was late.” is a complete sentence.",
+    "options": ["True", "False"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Run-on sentences can be corrected by using punctuation like a full stop or a comma with a conjunction.",
+    "options": ["True", "False"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20",
+    "question": "“All the children played in the park.” is a complete sentence.",
+    "options": ["True", "False"],
+    "correct": 0
+  }
+]
